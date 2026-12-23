@@ -5,6 +5,8 @@ Página inicial de um serviço fictício de cuidados para pets, construída com 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)
 
+**[Acesse online](https://kauacarrijo.github.io/we-care-landing-page/)**
+
 ![Tela do projeto We Care](docs/preview.jpg)
 
 ## Destaques
